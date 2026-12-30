@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "slug": "fendt-farmer-309-ci-2009",
+    "title": "Fendt Farmer 309 Ci",
+    "category": "tractor",
+    "soldOn": "2026-12-30"
+  },
+  {
+    "slug": "massey-ferguson-2230-2011",
+    "title": "Massey Ferguson 2230",
+    "category": "tractor",
+    "soldOn": "2026-12-30"
+  },
+  {
+    "slug": "fendt-favorit-512-c-1997",
+    "title": "Fendt Favorit 512 C",
+    "category": "tractor",
+    "soldOn": "2026-12-30"
+  },
+  {
+    "slug": "mccormick-cx-85-2005",
+    "title": "McCormick CX 85",
+    "category": "tractor",
+    "soldOn": "2026-12-30"
+  },
+  {
+    "slug": "same-argon-75-f-2005",
+    "title": "Same Argon 75 F",
+    "category": "tractor",
+    "soldOn": "2026-12-30"
+  }
+]

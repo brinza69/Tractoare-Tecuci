@@ -17,3 +17,8 @@
 # /product?slug=... and /post?p=... are small pages that forward to /utilaje/<slug> and /blog/<slug>.
 
 # --- generat de tools/build.mjs: utilaje vândute (nu edita sub această linie) ---
+/utilaje/fendt-farmer-309-ci-2009  /utilaje/tractoare  301
+/utilaje/massey-ferguson-2230-2011  /utilaje/tractoare  301
+/utilaje/fendt-favorit-512-c-1997  /utilaje/tractoare  301
+/utilaje/mccormick-cx-85-2005  /utilaje/tractoare  301
+/utilaje/same-argon-75-f-2005  /utilaje/tractoare  301
