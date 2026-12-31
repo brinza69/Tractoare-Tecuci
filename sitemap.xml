@@ -169,7 +169,8 @@
   </url>
   <url>
     <loc>https://www.tractoaretecuci.ro/blog</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/ce-putere-tractor-cp-hectare-lucrari.webp</image:loc></image:image>
     <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/vizionare-tractor-second-hand-15-minute.webp</image:loc></image:image>
     <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/john-deere-6125r-second-hand-puncte-tari-verificari.webp</image:loc></image:image>
     <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/ore-functionare-tractor-second-hand.webp</image:loc></image:image>
@@ -177,7 +178,11 @@
     <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/tractor-balotare-recoltare-fan-cultura-cereale-strujeni.webp</image:loc></image:image>
     <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/camp-cereale-verde-agricultura-precizie-linii-perfecte.webp</image:loc></image:image>
     <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/agricultura-moderna-vedere-drona-camp-cereale-romania.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/productie-agricola-legume-proaspete-ferma-romaneasca.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tractoaretecuci.ro/blog/ce-putere-tractor-cp-hectare-lucrari</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://www.tractoaretecuci.ro/assets/posts/ce-putere-tractor-cp-hectare-lucrari.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.tractoaretecuci.ro/blog/vizionare-tractor-second-hand-15-minute</loc>

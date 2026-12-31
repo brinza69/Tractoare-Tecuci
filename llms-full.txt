@@ -200,6 +200,71 @@ Luni–Vineri 09:00–17:00 · Sâmbătă 10:00–14:00; duminică: închis. Tel
 
 ## Ghiduri
 
+### Ce putere de tractor îți trebuie: CP, hectare și lucrări
+
+https://www.tractoaretecuci.ro/blog/ce-putere-tractor-cp-hectare-lucrari
+
+Puterea de tractor de care ai nevoie se calculează din lucrarea cea mai grea, nu direct din hectare. La arat la 20 cm pe sol mijlociu, socotește circa 60 CP la motor pentru fiecare metru de plug. Pe sol mai greu, luto-argilos, ajungi la circa 80 CP pe metru. Hectarele și zilele bune de lucru îți spun apoi câți metri de plug îți trebuie.
+Mai jos ai calculul pas cu pas, un tabel pe lucrări și unul pe suprafețe. Cifrele pornesc din două buletine ale serviciilor de consultanță agricolă ale universităților americane Michigan State și Georgia, transformate de noi în metri și hectare. Sunt repere de alegere, nu garanții: umiditatea, panta, anvelopele și reglajul utilajului schimbă rezultatul.
+De ce regula „CP pe hectar” nu ajunge
+Două ferme de 50 ha pot avea nevoie de tractoare foarte diferite. Una ară totul toamna, pe sol greu, în două săptămâni. Cealaltă lucrează fără plug și dă recoltatul la terți. Suprafața e aceeași, dar puterea necesară nu.
+O grilă pe suprafețe, ca aceea din ghidul nostru despre tractoare agricole, e bună ca prim reper. Înainte de cumpărare merită însă un calcul pe lucrările tale. Ai nevoie de patru informații:
+lucrarea cea mai grea pe care o faci cu tractorul, de obicei aratul sau scarificarea;
+suprafața pe care o faci cu acea lucrare, nu suprafața totală a fermei;
+zilele și orele în care chiar poți intra în câmp;
+tipul de sol și adâncimea la care lucrezi.
+Puterea la motor nu e puterea la plug
+Cifra din anunț este, de regulă, puterea motorului. Până la utilaj, o parte se pierde:
+La priza de putere ajung, în mod obișnuit, 75–85% din puterea motorului, potrivit buletinului Universității din Georgia.
+La cârlig, pentru tras, rămân și mai puțini cai. Buletinul Michigan State ia în calcul 62,5% din puterea la priză pe sol ferm, 55% pe sol lucrat și 47,5% pe arătură proaspătă. Procentele includ o rezervă de 17% pentru porțiunile grele.
+Exemplu: la un tractor de 100 CP, cu 80% la priză, ai cam 80 CP la priza de putere și în jur de 50 CP folosibili la plug, pe miriște. De aici vin multe dezamăgiri: utilajul a fost ales după cifra de pe capotă.
+Câți CP îți trebuie pe metru de utilaj
+Tabelul pornește de la forța de tracțiune din buletinul Michigan State. Pentru coloana cu puterea motorului am presupus că 80% din ea ajunge la priză.
+Lucrarea și vitezaCP la priză, pe metruCP la motor, pe metru
+Arat la 20 cm, sol nisipos, 7,2 km/h28circa 35
+Arat la 20 cm, sol mijlociu, 7,2 km/h47circa 60
+Arat la 20 cm, sol luto-argilos, 7,2 km/h66circa 80
+Cizel, 7,2 km/h45circa 55
+Disc greu, 7,2 km/h39circa 50
+Disc în tandem, prima trecere pe arătură, 6,4 km/h25circa 30
+Cultivator pe sol lucrat, 8,9 km/h21circa 25
+Două lucruri cresc repede necesarul:
+Adâncimea. În tabelele din Georgia, forța la plug crește proporțional cu adâncimea. La 25 cm ai nevoie de circa un sfert în plus față de 20 cm, iar la 30 cm, de circa jumătate în plus.
+Viteza. Dacă mergi cu 10% mai repede, puterea necesară crește cu mai mult de 10%.
+Utilajele acționate la priza de putere
+Aici contează puterea la priză. Buletinul din Georgia dă circa 6,5 CP pe metru la o cositoare cu discuri și circa 13,5 CP pe metru la una cu ciocănele. La cositoarea rotativă cu cuțite orizontale urcă la circa 34 CP pe metru. Pentru freze, tocătoare și prese, ia puterea minimă din cartea utilajului.
+Din hectare și zile în CP: calculul pentru arat
+Faci trei împărțiri simple:
+Hectare pe oră = suprafața împărțită la orele disponibile. Exemplu: 100 ha în 15 zile a câte 8 ore înseamnă 0,83 ha pe oră.
+Lățimea utilajului, în metri = hectare pe oră × 10, împărțit la viteză (km/h) și la 0,82. Ultima cifră scade timpul pierdut la întoarceri și suprapuneri. În exemplu: 8,3 împărțit la 7,2 și la 0,82 dă 1,4 m.
+Puterea = lățimea × CP pe metru din tabelul de mai sus. Pe sol mijlociu, 1,4 m înseamnă circa 85 CP la motor.
+Același calcul, pentru arat la 20 cm în 15 zile a câte 8 ore:
+Suprafața aratăLățimea pluguluiSol mijlociuSol luto-argilos
+50 ha0,7 mcirca 40 CPcirca 60 CP
+100 ha1,4 mcirca 85 CPcirca 115 CP
+150 ha2,1 mcirca 125 CPcirca 175 CP
+200 ha2,8 mcirca 165 CPcirca 235 CP
+300 ha4,2 mcirca 250 CPcirca 350 CP
+Citește tabelul ca pe un minim, pentru un tractor care în acele zile face doar arat. Dacă ai numai 8 zile bune în loc de 15, necesarul aproape se dublează. Dacă ari mai adânc, adaugă procentele de mai sus. La suprafețe mici nu hectarele decid, ci utilajul cel mai greu pe care vrei să-l tragi sau să-l ridici.
+Prea mic sau prea mare: cum îți dai seama
+Rețeaua americană de consultanță Extension propune un test simplu de viteză:
+Tractorul e probabil prea mic dacă nu poate trage utilajul cu mai mult de circa 5 km/h.
+Tractorul e probabil prea mare pentru acel utilaj dacă îl trage ușor la peste circa 13 km/h.
+Un tractor prea mic patinează, se uzează mai repede și întârzie lucrările. Unul prea mare consumă și costă mai mult pe oră decât cere lucrarea. Buletinul Michigan State recomandă să alegi pentru condițiile medii din fermă, nu pentru cea mai grea parcelă, și să treci lucrările ușoare pe un tractor mai mic, dacă ai două.
+Puterea nu lucrează singură. Un tractor ușor, cu mulți cai, patinează la plug înainte să-și folosească motorul. Verifică și masa, lestul, capacitatea ridicătorului și anvelopele.
+Exemple cu utilaje din stoc
+85 CP: McCormick X4.80 XL din 2020 e un tractor viticol, cu tiranți și priză de putere față. După calculul de putere, ar trage circa 1,4 m de plug la 20 cm pe sol mijlociu. Rostul lui e însă între rânduri, cu utilaje purtate și la priză, nu la arat suprafețe mari.
+125 CP: John Deere 6125R din 2015 are încărcător frontal și cutie PowerQuad. Se potrivește unei ferme cu lucrări amestecate: circa 2 m de plug pe sol mijlociu, fân, transport, încărcat.
+300 CP: Fendt 930 Vario din 2008 e pentru lucrări grele pe suprafețe mari. TractorData indică pentru model 250 CP la priza de putere și circa 10,3 tone. Asta înseamnă, în calcul, în jur de 5 m de plug pe sol mijlociu sau 3,8 m pe sol luto-argilos.
+La semănat, puterea de tras e rareori problema. Buletinul Michigan State dă 4,6 CP la cârlig pe rând, adică pentru șase rânduri circa 50 CP la priză pe sol pregătit. La o semănătoare ca Gaspardo Monica, cu buncăr de îngrășăminte de 1.200 kg, verifică mai ales ridicătorul și lestul din față.
+Ce pregătești înainte să alegi tractorul
+Lista utilajelor pe care le ai, cu lățimea, masa și puterea cerută de producător.
+Suprafața pentru lucrarea cea mai grea și zilele reale de lucru din ultimii ani.
+Adâncimea la care ari și tipul de sol de pe majoritatea parcelelor.
+Turația de care au nevoie utilajele la priza de putere și numărul de prize hidraulice.
+Lucrările pe care vrei să le adaugi în următorii ani.
+Cu lista asta poți compara direct tractoarele din stoc. Pe pagina fiecărui utilaj găsești anul, proveniența, descrierea și pozele. Pentru preț, vizionare la Tecuci și transport, sună-ne sau scrie-ne pe WhatsApp și spune-ne ce utilaje tragi, pe ce sol și pe câte hectare.
+
 ### Vizionarea unui tractor second hand: primele 15 minute
 
 https://www.tractoaretecuci.ro/blog/vizionare-tractor-second-hand-15-minute
